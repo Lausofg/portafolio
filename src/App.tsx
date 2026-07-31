@@ -22,35 +22,48 @@ export default function App() {
               initial={{ opacity: 0, y: 28 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: 'easeOut' }}
-              className="max-w-3xl"
+              className="grid gap-12 lg:grid-cols-[1.5fr_1fr] lg:items-center"
             >
-              <p className="mb-4 inline-flex items-center rounded-full border border-borderSoft bg-pinkLight px-4 py-2 text-sm font-medium text-text/80 shadow-soft">
-                <Sparkles className="mr-2 h-4 w-4 text-accent" />
-                Product Designer • UX Researcher • UI Designer • Front-End Developer
-              </p>
-              <h1 className="mt-6 text-5xl font-semibold tracking-tight text-text sm:text-6xl">
-                Laura Sofía Guerrero Ante
-              </h1>
-              <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
-                I am an Interactive Media Design student passionate about creating digital products through research, design, and development.
-                I enjoy understanding people before designing solutions. Research is one of the most important parts of my design process,
-                helping me transform insights into intuitive and meaningful digital experiences.
-              </p>
-              <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-                <a
-                  href="#projects"
-                  className="inline-flex items-center justify-center rounded-2xl bg-text px-6 py-3 text-sm font-semibold text-white transition hover:bg-zinc-900"
-                >
-                  View Projects
-                  <ChevronDown className="ml-2 h-4 w-4" />
-                </a>
-                <a
-                  href="/resume.pdf"
-                  className="inline-flex items-center justify-center rounded-2xl border border-borderSoft bg-white px-6 py-3 text-sm font-semibold text-text transition hover:bg-pinkLight"
-                >
-                  <Download className="mr-2 h-4 w-4" />
-                  Download Resume
-                </a>
+              <div className="max-w-3xl">
+                <p className="mb-4 inline-flex items-center rounded-full border border-borderSoft bg-pinkLight px-4 py-2 text-sm font-medium text-text/80 shadow-soft">
+                  <Sparkles className="mr-2 h-4 w-4 text-accent" />
+                  Product Designer • UX Researcher • UI Designer • Front-End Developer
+                </p>
+                <h1 className="mt-6 text-5xl font-semibold tracking-tight text-text sm:text-6xl">
+                  Laura Sofía Guerrero Ante
+                </h1>
+                <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
+                  I am an Interactive Media Design student passionate about creating digital products through research, design, and development.
+                  I enjoy understanding people before designing solutions. Research is one of the most important parts of my design process,
+                  helping me transform insights into intuitive and meaningful digital experiences.
+                </p>
+                <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+                  <a
+                    href="#projects"
+                    className="inline-flex items-center justify-center rounded-2xl bg-text px-6 py-3 text-sm font-semibold text-white transition hover:bg-zinc-900"
+                  >
+                    View Projects
+                    <ChevronDown className="ml-2 h-4 w-4" />
+                  </a>
+                  <a
+                    href="/resume.pdf"
+                    className="inline-flex items-center justify-center rounded-2xl border border-borderSoft bg-white px-6 py-3 text-sm font-semibold text-text transition hover:bg-pinkLight"
+                  >
+                    <Download className="mr-2 h-4 w-4" />
+                    Download Resume
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-center justify-center">
+                <div className="relative flex h-full w-full max-w-[360px] items-center justify-center rounded-[2rem] border border-borderSoft bg-surface p-6 shadow-soft">
+                  <div className="flex h-full w-full flex-col items-center justify-center rounded-[1.75rem] border-2 border-dashed border-accentSoft bg-white/80 p-8 text-center">
+                    <span className="text-xs uppercase tracking-[0.24em] text-muted">Foto de Laura</span>
+                    <div className="mt-6 flex h-28 w-28 items-center justify-center rounded-full bg-pinkLight text-sm font-semibold text-text shadow-soft">
+                      <img src="/default-photo.svg" alt="Photo of Laura" className="h-full w-full rounded-full p-2" />
+                    </div>
+                  </div>
+                </div>
               </div>
             </motion.div>
           </div>
