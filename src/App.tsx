@@ -27,30 +27,26 @@ export default function App() {
               <div className="max-w-3xl">
                 <p className="mb-4 inline-flex items-center rounded-full border border-borderSoft bg-pinkLight px-4 py-2 text-sm font-medium text-text/80 shadow-soft">
                   <Sparkles className="mr-2 h-4 w-4 text-accent" />
-                  Product Designer • UX Researcher • UI Designer • Front-End Developer
+                  UX Research • Product Design • UI • Front-end
                 </p>
                 <h1 className="mt-6 text-5xl font-semibold tracking-tight text-text sm:text-6xl">
                   Laura Sofía Guerrero Ante
                 </h1>
-                <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
-                  I am an Interactive Media Design student passionate about creating digital products through research, design, and development.
-                  I enjoy understanding people before designing solutions. Research is one of the most important parts of my design process,
-                  helping me transform insights into intuitive and meaningful digital experiences.
+                <p className="mt-4 max-w-2xl text-lg leading-8 text-muted">
+                  Research-first product designer. I translate interviews into product decisions and ship polished interfaces.
                 </p>
-                <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+                <div className="mt-10 flex gap-4">
                   <a
                     href="#projects"
                     className="inline-flex items-center justify-center rounded-2xl bg-text px-6 py-3 text-sm font-semibold text-white transition hover:bg-zinc-900"
                   >
-                    View Projects
-                    <ChevronDown className="ml-2 h-4 w-4" />
+                    View case studies
                   </a>
                   <a
                     href="/resume.pdf"
-                    className="inline-flex items-center justify-center rounded-2xl border border-borderSoft bg-white px-6 py-3 text-sm font-semibold text-text transition hover:bg-pinkLight"
+                    className="inline-flex items-center justify-center rounded-2xl border border-borderSoft bg-white px-5 py-3 text-sm font-semibold text-text transition hover:bg-pinkLight"
                   >
-                    <Download className="mr-2 h-4 w-4" />
-                    Download Resume
+                    Resume
                   </a>
                 </div>
               </div>
@@ -75,15 +71,16 @@ export default function App() {
               <div>
                 <SectionHeading number="01" title="About Me" />
                 <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
-                  My design philosophy blends human-centered research, creative clarity, and problem-solving rigor. I lean on discovery, testing, and synthesis to build thoughtful experiences that feel intuitive,
-                  polished, and purposeful.
+                  I combine human-centered research with product thinking and craft-driven interface design.
+                  I start with people, translate insights into clear experience direction, and shape solutions that feel intuitive,
+                  meaningful, and polished.
                 </p>
                 <div className="mt-10 grid gap-4 sm:grid-cols-2">
                   {[
-                    { title: 'Research', description: 'Insights drive every decision, from interviews to usability.' },
-                    { title: 'Creativity', description: 'Elegant systems are born from bold simplicity and restraint.' },
-                    { title: 'Problem Solving', description: 'I define challenges clearly and design with measurable outcomes.' },
-                    { title: 'Development', description: 'Building polished interfaces with HTML, CSS, and React.' },
+                    { title: 'Research', description: 'I uncover what people need through interviews, empathy, and evidence-backed insight.' },
+                    { title: 'Product strategy', description: 'I turn findings into clear goals, flows, and experience decisions.' },
+                    { title: 'UI design', description: 'I create visual systems that are polished, consistent, and easy to use.' },
+                    { title: 'Front-end', description: 'I build interfaces with attention to interaction detail, accessibility, and responsiveness.' },
                   ].map((item) => (
                     <article key={item.title} className="rounded-3xl border border-borderSoft bg-white p-6 shadow-soft">
                       <h3 className="text-lg font-semibold text-text">{item.title}</h3>
@@ -93,7 +90,7 @@ export default function App() {
                 </div>
               </div>
               <div>
-                <SectionHeading number="02" title="Timeline" />
+                <SectionHeading number="02" title="Approach" />
                 <AboutTimeline />
               </div>
             </div>
@@ -102,7 +99,7 @@ export default function App() {
 
         <section id="skills" className="bg-background py-24">
           <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <SectionHeading number="03" title="Skills" description="Product design, research, and front-end skills I use to create polished digital experiences." />
+            <SectionHeading number="03" title="Skills" description="Core capabilities across research, product design, and front-end execution." />
             <div className="mt-10 grid gap-6 lg:grid-cols-3">
               {skills.map((skill) => (
                 <SkillCard key={skill.title} skill={skill} />
@@ -113,7 +110,7 @@ export default function App() {
 
         <section id="projects" className="border-t border-borderSoft bg-surface py-24">
           <div className="mx-auto max-w-6xl px-6 lg:px-8">
-            <SectionHeading number="04" title="Featured Projects" description="Premium case studies that blend design strategy, interaction, and front-end execution." />
+            <SectionHeading number="04" title="Featured Projects" description="Featured case studies that connect research, product strategy, visual design, and implementation." />
             <div className="mt-10 space-y-8">
               {projects.map((project) => (
                 <ProjectCard key={project.title} project={project} />
@@ -126,7 +123,7 @@ export default function App() {
           <div className="mx-auto max-w-6xl px-6 lg:px-8">
             <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
               <div>
-                <SectionHeading number="05" title="Contact" description="Let’s connect and create meaningful digital experiences together." />
+                <SectionHeading number="05" title="Contact" description="I’m open to product design internships, UX research collaborations, and front-end design opportunities." />
                 <div className="mt-8 rounded-[1.75rem] border border-borderSoft bg-white p-8 shadow-soft">
                   <ContactForm />
                 </div>
@@ -151,6 +148,12 @@ export default function App() {
                       <p className="text-xs uppercase tracking-[0.24em] text-muted">Phone</p>
                       <a href="tel:+573134362775" className="mt-2 block text-base font-semibold text-text hover:text-accent">
                         +57 313 436 2775
+                      </a>
+                    </div>
+                    <div>
+                      <p className="text-xs uppercase tracking-[0.24em] text-muted">Portfolio</p>
+                      <a href="https://www.behance.net/gallery/247439257/MindRest-A-UX-Study-on-Student-Sleep" target="_blank" rel="noreferrer" className="mt-2 block text-base font-semibold text-text hover:text-accent">
+                        View research case study
                       </a>
                     </div>
                   </div>

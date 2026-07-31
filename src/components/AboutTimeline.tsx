@@ -1,8 +1,8 @@
 const events = [
-  { title: 'Research first', description: 'I start every project with empathy, interviews, and user insights.' },
-  { title: 'Define the problem', description: 'I translate findings into clear goals, patterns, and design direction.' },
-  { title: 'Design intentionally', description: 'I create interfaces that balance usability, brand, and craftsmanship.' },
-  { title: 'Deliver with care', description: 'I build polished experiences with front-end attention to detail.' },
+  { title: 'Research first', description: 'I start every project with empathy, interviews, and evidence-backed user insights.' },
+  { title: 'Define the opportunity', description: 'I turn findings into clear product direction and measurable design goals.' },
+  { title: 'Design intentionally', description: 'I create flows and visual systems that feel effortless and focused.' },
+  { title: 'Build with care', description: 'I deliver polished interfaces with attention to accessibility and responsiveness.' },
 ];
 
 export function AboutTimeline() {
